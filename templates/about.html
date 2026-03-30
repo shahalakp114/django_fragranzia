@@ -1,0 +1,106 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - Fragraniza</title>
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo">Fragraniza</div>
+
+    <nav>
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'product' %}">Products</a>
+        <a href="#">Gifting</a>
+        <a href="{% url 'about' %}" class="active">About</a>
+    </nav>
+
+    <div class="nav-icons">
+        <input type="text" placeholder="Search Here">
+        <i class="fa fa-shopping-cart"></i>
+        <i class="fa fa-user"></i>
+    </div>
+</header>
+
+<!-- About Section -->
+<section class="about-container">
+    <div class="about-text">
+        <h1>About Fragraniza</h1>
+        <p class="breadcrumb">Home > About</p>
+
+        <p>
+            At Fragraniza, we believe that a perfume is more than just a scent—
+            it's a story, an art, and a science combined to create memories that linger.
+        </p>
+
+        <p>
+            Guided by passion and precision, we source the finest ingredients
+            from around the world to create perfumes that resonate with authenticity.
+        </p>
+
+        <p>
+            Our commitment goes beyond creating fragrances. We aim to inspire confidence
+            and celebrate uniqueness through every drop we produce.
+        </p>
+
+        <p>
+            With a legacy built on quality and innovation, we invite you to explore
+            our collection and find a scent that speaks your story.
+        </p>
+    </div>
+
+    <div class="about-images">
+        <img src="{% static 'images/Frame 186 (1).png' %}" class="img-top">
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-left">
+            <h2>Fragraniza</h2>
+        </div>
+
+        <div>
+            <h4>Pages</h4>
+            <p>Home</p>
+            <p>Products</p>
+            <p>Gifting</p>
+            <p>About</p>
+        </div>
+
+        <div>
+            <h4>Quick Links</h4>
+            <p>Privacy Policy</p>
+            <p>Terms</p>
+            <p>FAQs</p>
+        </div>
+
+        <div>
+            <h4>Contact</h4>
+            <p>example@gmail.com</p>
+            <p>+91 9876543210</p>
+
+            <div class="social">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-x-twitter"></i>
+                <i class="fab fa-linkedin"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2024 Fragraniza Company. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>

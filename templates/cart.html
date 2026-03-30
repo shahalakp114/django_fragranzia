@@ -1,0 +1,208 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="{% static 'css/cart.css' %}">
+
+</head>
+<body>
+
+
+<header>
+
+    <input type="checkbox"name="" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+    <a href="#" class="logo">FRAGRANZA</a>
+
+    <nav class="navbar">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'product' %}">Products</a>
+        <a href="#">Gifting</a>
+        <a href="{% url 'about' %}">About</a>
+    </nav>
+
+    <div class="search-container">
+        <input type="text" placeholder="search here">
+        <i class="fa fa-search"></i>
+    </div>
+
+    <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+        <a href="{% url 'cart' %}" class="fas fa-shopping-cart"></a>
+        <!-- <a href="#" class="fa-solid fa-magnifying-glass"></a> -->
+        <a href="#" class="fa-regular fa-bell"></a>
+    </div>
+</header>
+
+
+<div class="main-cart">
+
+    <!-- LEFT SIDE PRODUCTS -->
+    <div class="cart-left">
+
+        <div class="cart">
+            <h2>Cart</h2>
+        </div>
+        <div class="breadcrumb">
+            <a href="{% url 'index' %}">Home ></a>
+            <a href="#">Cart</a>
+        </div>
+
+
+        <div class="product-card">
+            <img src="{% static 'images/Product 2 (10).png' %}" alt="Perfume">            
+            <div class="product-info">
+                <h3>Autograph eau de parfum 100ml for men</h3>
+                <div class="quantity">
+                    <button class="minus">-</button>
+                    <span class="count">1</span>
+                    <button class="plus">+</button>
+                </div>
+
+                <p class="price">Rs 899 <span>Rs 2000</span> <b>61% off</b></p>
+
+                <div class="buttons">
+                    <button class="delete">Delete</button>
+                    <button class="share">Share</button>
+                    <button class="buy">Buy</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/Product 2 (14).png' %}" alt="Perfume">            <div class="product-info">
+                <h3>Autograph eau de parfum 100ml for men</h3>
+                <div class="quantity">
+                    <button class="minus">-</button>
+                    <span class="count">1</span>
+                    <button class="plus">+</button>
+                </div>
+
+                <p class="price">Rs 899 <span>Rs 2000</span> <b>61% off</b></p>
+
+                <div class="buttons">
+                    <button class="delete">Delete</button>
+                    <button class="share">Share</button>
+                    <button class="buy">Buy</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="{% static 'images/product (14).png' %}" alt="Perfume">            <div class="product-info">
+                <h3>Autograph eau de parfum 100ml for men</h3>
+                <div class="quantity">
+                    <button class="minus">-</button>
+                    <span class="count">1</span>
+                    <button class="plus">+</button>
+                </div>
+
+                <p class="price">Rs 899 <span>Rs 2000</span> <b>61% off</b></p>
+
+                <div class="buttons">
+                    <button class="delete">Delete</button>
+                    <button class="share">Share</button>
+                    <button class="buy">Buy</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE CHECKOUT -->
+    <div class="check">
+
+        <h3>Check Out</h3>
+
+        <div class="row">
+            <span>Price (3 Items)</span>
+            <span>Rs 3,097</span>
+        </div>
+
+        <div class="row">
+            <span>Discount</span>
+            <span>Rs 4,404</span>
+        </div>
+
+        <div class="row">
+            <span>Delivery Charge</span>
+            <span class="free">Free</span>
+        </div>
+
+        
+
+        <div class="row total">
+            <span>Total Amount</span>
+            <span>Rs 3,493</span>
+        </div>
+
+        <hr>
+        
+        <button class="checkout-btn">Proceed to Buy</button>
+
+    </div> 
+</div>
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+            <h2>Fragranza</h2>
+        </div>
+
+        <div class="footer-links">
+            <h3>Pages</h3>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Gifting</a>
+            <a href="#">About</a>
+            <a href="#">Profile</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#">Privacy policy</a>
+            <a href="#">Terms and conditions</a>
+            <a href="#">FAQs</a>
+            <a href="#">Customer service</a>
+        </div>
+
+        <div class="footer-contact">
+            <p><i class="fa-regular fa-envelope"></i> trafurniture@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i> +91 9876543210</p>
+
+            <h3>Social Media</h3>
+            <div class="social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-linkedin"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <div class="bottom-links">
+            <a href="#">Web Accessibility</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy Statement</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <p>© 2024 Fragranza Company. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+</div>
+</body>
+</html>
